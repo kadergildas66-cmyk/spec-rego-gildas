@@ -1,0 +1,9 @@
+{
+  "name": "spec-rego-gildas",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Rego in JavaScript - lexer, parser and evaluator",
+  "main": "src/index.js",
+  "scripts": { "test": "node --test test/" },
+  "license": "MIT"
+}
